@@ -1,0 +1,5 @@
+packages:
+  bench/resource-pool-bench.cabal
+  resource-pool.cabal
+
+benchmarks: true
